@@ -1,0 +1,30 @@
+================================================================
+FAQ CHATBOT - DEMO MODE
+================================================================
+
+You: How long is the internship?
+Bot (match score 1.00): The CodeAlpha internship runs for about one month. For example, my Python Programming batch ran from 10 November 2026 to 10 December 2026.
+
+You: What tasks are in the AI internship?
+Bot (match score 1.00): Each domain has its own task list. The Artificial Intelligence internship has 4 tasks: (1) Language Translation Tool, (2) Chatbot for FAQs, (3) Object Detection and Tracking, and (4) Music Generation with AI. The Python internship tasks were a Hangman game, a Basic Chatbot, and a Stock Portfolio Tracker.
+
+You: Do I have to complete all 4 tasks?
+Bot (match score 0.72): You do not have to complete every task. For the Artificial Intelligence internship, completing any 2 or 3 of the 4 tasks is enough to be eligible for the certificate.
+
+You: Will I get a certificate?
+Bot (match score 1.00): Yes. Interns who complete the required tasks and submit them properly receive an internship certificate from CodeAlpha. Certificates are issued after the internship batch ends - for my Python batch, CodeAlpha confirmed the certificate would be issued after the batch end date (10 December 2026).
+
+You: How do I submit my work?
+Bot (match score 0.83): The usual process is: (1) put your code in a GitHub repository, (2) keep the code and a README for each task, and (3) submit the repository / folder link through the submission route given by CodeAlpha (submission form or the link they ask you to share). Always check the instructions in your offer email.
+
+You: What is the last date to submit?
+Bot (match score 0.94): Tasks must be submitted before the internship batch ends. For the current batch the deadline is 10 December 2026.
+
+You: Is the internship remote?
+Bot (match score 1.00): The CodeAlpha internship is fully online / remote. You work from home, build the tasks on your own computer, and submit them online.
+
+You: What is the weather like today?
+Bot (match score 0.00): Sorry, I do not have an answer for that yet. I can answer questions about: internship duration, the tasks, how many tasks to complete, the certificate, how to submit, deadlines, and whether it is online.
+
+================================================================
+Demo finished.

@@ -1,0 +1,29 @@
+================================================================
+MUSIC GENERATION WITH AI - LSTM NEURAL NETWORK
+================================================================
+Training melodies: 7
+  - Ode to Joy (Beethoven, 1824)
+  - Twinkle Twinkle Little Star (traditional)
+  - Frere Jacques (traditional)
+  - Mary Had a Little Lamb (traditional)
+  - Au Clair de la Lune (traditional)
+  - Jingle Bells chorus (Pierpont, 1857)
+  - Lightly Row (traditional)
+Vocabulary: 6 different notes (C4 to A4)
+Model: Embedding + LSTM (hidden 128, 2 layers) + Linear, 216,006 parameters
+Training on 146 examples for 300 epochs...
+  epoch    1  loss = 1.7960  accuracy = 23%
+  epoch   50  loss = 0.0495  accuracy = 97%
+  epoch  100  loss = 0.0480  accuracy = 97%
+  epoch  150  loss = 0.0477  accuracy = 97%
+  epoch  200  loss = 0.0482  accuracy = 97%
+  epoch  250  loss = 0.0476  accuracy = 97%
+  epoch  300  loss = 0.0476  accuracy = 97%
+
+Generated melody (note names):
+  C4 E4 G4 E4 C4 E4 G4 A4 E4 D4 C4 C4 C4 D4 E4 E4 D4 E4 D4 E4 E4 D4 C4 C4 D4 C4 D4 E4 E4 E4 E4 D4
+
+Saved: generated_melody.mid  (play it with any music player / VLC)
+MIDI file: generated_melody.mid
+Length: 17.1 seconds, 32 notes
+Notes: C4 E4 G4 E4 C4 E4 G4 A4 E4 D4 C4 C4 C4 D4 E4 E4 D4 E4 D4 E4 E4 D4 C4 C4 D4 C4 D4 E4 E4 E4 E4 D4

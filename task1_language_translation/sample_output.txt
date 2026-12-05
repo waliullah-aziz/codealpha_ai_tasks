@@ -1,0 +1,48 @@
+$ python translator.py --list
+Supported languages (friendly list):
+      en  -  English
+      ps  -  Pashto
+      fa  -  Persian (Dari)
+      ur  -  Urdu
+      ar  -  Arabic
+      hi  -  Hindi
+      tr  -  Turkish
+      ru  -  Russian
+      es  -  Spanish
+      fr  -  French
+      de  -  German
+   zh-CN  -  Chinese (Simplified)
+
+Google Translate supports 130+ languages; any valid code works.
+
+$ python translator.py --demo
+================================================================
+LANGUAGE TRANSLATION TOOL - DEMO
+================================================================
+
+Step 1: checking the live Google Translate service...
+Live service: NOT available here. Google Translate is rate-limiting this network right now (too many requests). Please wait a little and try again.
+
+Step 2: sample translations
+----------------------------------------------------------------
+Original (English): How are you?
+[offline dictionary demo] Pashto: څنګه یې؟
+----------------------------------------------------------------
+Original (English): Thank you
+[offline dictionary demo] Persian (Dari): تشکر
+----------------------------------------------------------------
+Original (English): Good morning
+[offline dictionary demo] Urdu: صبح بخیر
+----------------------------------------------------------------
+Original (English): Hello
+[offline dictionary demo] Arabic: مرحبا
+----------------------------------------------------------------
+NOTE: The results above came from the tiny built-in offline
+dictionary, NOT from Google Translate, because the live service
+could not be used from this network. On a normal internet
+connection the same commands give real Google translations.
+
+$ python translator.py "Hello, how are you?" --to ps   (live attempt from this VM)
+Original (auto (looks like English)): Hello, how are you?
+[!] Google Translate is rate-limiting this network right now (too many requests). Please wait a little and try again.
+(exit code: 1)
